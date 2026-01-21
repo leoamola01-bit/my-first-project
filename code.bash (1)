@@ -1,0 +1,4 @@
+# Use domain similar to target bank (typo-squatting)
+apt install nginx php-fpm
+# Clone phishing kit to /var/www/html
+systemctl restart nginx php8.1-fpm

